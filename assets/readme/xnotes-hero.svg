@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="190" viewBox="0 0 800 190" role="img" aria-labelledby="title desc">
+  <title id="title">X Notes by Sachin Kumawat</title>
+  <desc id="desc">Personal notes, checklists and reminders. Flutter, Dart and SQLite.</desc>
+  <defs>
+    <linearGradient id="bg"><stop stop-color="#242032"/><stop offset="1" stop-color="#16151e"/></linearGradient>
+    <linearGradient id="tile" x2="1" y2="1"><stop stop-color="#f9d58e"/><stop offset="1" stop-color="#efbc69"/></linearGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#c3acd7" opacity=".12"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="798" height="188" rx="24" fill="url(#bg)" stroke="#534760" stroke-width="2"/>
+  <rect x="570" y="1" width="228" height="188" rx="23" fill="url(#dots)"/>
+  <rect x="25" y="28" width="134" height="134" rx="30" fill="url(#tile)"/>
+  <g transform="translate(52 49)" stroke="#302338" stroke-width="5" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M9 0H57L77 20V81Q77 90 68 90H9Q0 90 0 81V9Q0 0 9 0Z"/>
+    <path d="M57 0V20H77M14 36L20 42L30 31M39 37H61M14 59L20 65L30 54M39 60H61"/>
+  </g>
+  <g font-family="Arial, sans-serif">
+    <text x="188" y="72" font-size="57" font-weight="700" letter-spacing="-1.7" fill="#fcf8f2">X Notes</text>
+    <text x="191" y="116" font-size="30" font-weight="600" fill="#f5cc87">Sachin Kumawat</text>
+    <text x="192" y="154" font-size="23" fill="#cbc3d7">Flutter · Dart · SQLite</text>
+  </g>
+  <g transform="translate(574 27)">
+    <rect x="0" y="0" width="90" height="134" rx="14" fill="#f6cf83"/>
+    <rect x="102" y="14" width="86" height="65" rx="13" fill="#bcb5e6"/>
+    <rect x="102" y="87" width="86" height="47" rx="13" fill="#a9d1b9"/>
+    <g stroke="#3c303b" stroke-width="3.5" stroke-linecap="round" fill="none">
+      <path d="M13 22H59M13 35H73M13 58L17 62L24 54M33 59H72M13 79L17 83L24 75M33 80H65"/>
+      <path d="M114 35H171M114 49H158"/>
+      <circle cx="120" cy="110" r="8"/><path d="M120 105V110L123 113M136 110H175"/>
+    </g>
+  </g>
+</svg>
